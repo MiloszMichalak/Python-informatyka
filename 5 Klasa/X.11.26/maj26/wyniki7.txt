@@ -1,0 +1,28 @@
+7.1
+Jan	4.7
+Feb	2.0
+Mar	1.4
+Apr	1.0
+May	15.8
+Jun	23.0
+Jul	19.5
+Aug	22.0
+Sep	11.5
+Oct	12.5
+Nov	6.5
+Dec	3.5
+
+7.2
+Jan	11
+Feb	7
+Mar	20
+Apr	8
+May	20
+Jun	11
+Jul	10
+Aug	8
+Sep	14
+Oct	15
+Nov	10
+Dec	10
+
