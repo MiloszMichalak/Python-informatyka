@@ -1,0 +1,6 @@
+SELECT DISTINCT Pr.nazwa
+FROM (((Producent AS Pr
+INNER JOIN Laziki AS L ON Pr.kod_producenta = L.kod_producenta)
+INNER JOIN Pomiary AS Po ON L.nr_lazika = Po.nr_lazika)
+INNER JOIN Obszary AS O ON Po.kod_obszaru = O.kod_obszaru)
+WHERE O.nazwa_obszaru = 'Arcadia' AND YEAR(Po.data_pomiaru) = 2060;
